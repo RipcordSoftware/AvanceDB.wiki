@@ -2,15 +2,15 @@ The following table shows the support for each of the REST verb/uri combinations
 
 URI|Verb|Supported|Params.|Supported|Notes
 ---|----|---------|-------|---------|-----
-/  | GET | *Yes*
+/  | GET | **Yes**
 /_active_tasks | GET | No
-/_all_dbs | GET | Yes
+/_all_dbs | GET | **Yes**
 /_config | GET | Partial | | | query_servers and native_query_servers only
 /_db_updates | GET | No
 /_log | GET | No
 /_replicate | POST | No
 /_restart | POST | No
 /_stats | GET | No
-/_utils | * | Yes
-/_uuids | GET | Yes | count | Yes
+/_utils | * | **Yes**
+/_uuids | GET | **Yes** | count | **Yes**
 /favicon | GET | No
