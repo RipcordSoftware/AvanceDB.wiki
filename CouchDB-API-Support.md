@@ -1,5 +1,6 @@
 The following table shows the support for each of the REST verb/uri combinations supported by AvanceDB. If a combination isn't listed then it probably isn't supported yet.
 
+##Server
 URI|Verb|Supported|Params.|Supported|Notes
 ---|----|---------|-------|---------|-----
 /  | GET | **Yes**
@@ -15,6 +16,7 @@ URI|Verb|Supported|Params.|Supported|Notes
 /_uuids | GET | **Yes** | count | **Yes**
 /favicon | GET | No
 
+##Database
 URI|Verb|Supported|Params.|Supported|Notes
 ---|----|---------|-------|---------|-----
 /db | HEAD | **Yes**
