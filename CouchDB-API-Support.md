@@ -13,4 +13,4 @@ URI|Verb|Supported|Params.|Supported|Notes
 /_stats | GET | No
 /_utils | * | Yes
 /_uuids | GET | Yes
-/favicon | GET No
+/favicon | GET | No
