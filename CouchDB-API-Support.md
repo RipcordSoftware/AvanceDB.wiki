@@ -6,7 +6,7 @@ URI|Verb|Support|Param|Support|Notes
 /  | GET | **Yes**
 /_active_tasks | GET | No
 /_all_dbs | GET | **Yes**
-/_config | GET | **Partial** | | | query_servers and native_query_servers only
+/_config | GET | **Partial** | | | `query_servers` and `native_query_servers` only
 /_db_updates | GET | No
 /_log | GET | No
 /_replicate | POST | No
