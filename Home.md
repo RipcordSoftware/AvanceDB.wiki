@@ -1,5 +1,5 @@
 #AvanceDB
-AvanceDB is an in-memory database implementing a subset of the CouchDB REST API. We aim to support the following CouchDB features:
+AvanceDB is an in-memory database implementing a large subset of the CouchDB REST API. We aim to support the following CouchDB features:
 * Futon and Fauxton
 * JavaScript Map/Reduce
 * Replication
