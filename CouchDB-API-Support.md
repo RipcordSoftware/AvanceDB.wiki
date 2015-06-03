@@ -6,5 +6,11 @@ URI|Verb|Supported|Parameters|Supported|Notes
 /_active_tasks | GET | No
 /_all_dbs | GET | Yes
 /_config | GET | Partial | | | query_servers and native_query_servers only
+/_db_updates | GET | No
+/_log | GET | No
+/_replicate | POST | No
+/_restart | POST | No
+/_stats | GET | No
 /_utils | * | Yes
 /_uuids | GET | Yes
+/favicon | GET No
