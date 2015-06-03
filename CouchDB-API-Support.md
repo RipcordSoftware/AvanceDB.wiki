@@ -20,4 +20,6 @@ URI|Verb|Supported|Params.|Supported|Notes
 URI|Verb|Supported|Params.|Supported|Notes
 ---|----|---------|-------|---------|-----
 /db | HEAD | **Yes**
-    | GET  | **Yes **
+    | GET  | **Yes**
+    | PUT  | **Yes**
+    | DELETE | **Yes**
