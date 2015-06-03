@@ -23,3 +23,4 @@ URI|Verb|Supported|Params.|Supported|Notes
     | GET  | **Yes**
     | PUT  | **Yes**
     | DELETE | **Yes**
+    | POST | No
