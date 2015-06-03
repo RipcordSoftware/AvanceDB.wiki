@@ -1,4 +1,4 @@
-The following table shows the support for each of the REST verb/uri combinations supported by AvanceDB. If a combination isn't listed then it probably isn't supported yet.
+The following tables show the support for each of the REST verb/uri combinations supported by AvanceDB. If a combination isn't listed then it probably isn't supported yet.
 
 ##Server
 URI|Verb|Support|Param|Support|Notes
