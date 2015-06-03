@@ -5,6 +5,7 @@ AvanceDB is an in-memory database implementing a large subset of the CouchDB RES
 * Replication
 * Apache Lucene and Elasticsearch integration
 * Compatibility with common CouchDB clients like Cradle, Nano and others
+* Compatibility with PouchDB
 
 The main advantage AvanceDB has over CouchDB is blistering fast document lookup and map/reduce performance. If you are currently using CouchDB and struggle with view build times then AvanceDB should be a seamless replacement for your view workload.
 
