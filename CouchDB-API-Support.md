@@ -1,8 +1,8 @@
 The following table shows the support for each of the REST verb/uri combinations supported by AvanceDB. If a combination isn't listed then it probably isn't supported yet.
 
 ##Server
-URI|Verb|Supported|Params.|Supported|Notes
----|----|---------|-------|---------|-----
+URI|Verb|Support|Param|Support|Notes
+---|----|-------|-----|-------|-----
 /  | GET | **Yes**
 /_active_tasks | GET | No
 /_all_dbs | GET | **Yes**
@@ -17,8 +17,8 @@ URI|Verb|Supported|Params.|Supported|Notes
 /favicon | GET | No
 
 ##Database
-URI|Verb|Supported|Params.|Supported|Notes
----|----|---------|-------|---------|-----
+URI|Verb|Support|Param|Support|Notes
+---|----|-------|-----|-------|-----
 /db | HEAD | **Yes**
     | GET  | **Yes**
     | PUT  | **Yes**
