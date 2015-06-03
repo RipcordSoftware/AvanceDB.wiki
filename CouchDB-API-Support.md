@@ -14,3 +14,8 @@ URI|Verb|Supported|Params.|Supported|Notes
 /_utils | * | **Yes**
 /_uuids | GET | **Yes** | count | **Yes**
 /favicon | GET | No
+
+URI|Verb|Supported|Params.|Supported|Notes
+---|----|---------|-------|---------|-----
+/db | HEAD | **Yes**
+    | GET  | **Yes **
