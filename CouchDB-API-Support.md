@@ -2,4 +2,4 @@ The following table shows the support for each of the REST verb/uri combinations
 
 URI|Verb|Supported|Parameters|Supported|Notes
 ---|----|---------|----------|---------|-----
-/  | GET | Yes | | | |
+/  | GET | Yes
