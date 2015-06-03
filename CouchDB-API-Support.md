@@ -24,3 +24,17 @@ URI|Verb|Supported|Params.|Supported|Notes
     | PUT  | **Yes**
     | DELETE | **Yes**
     | POST | No
+/db/_all_docs | * | No
+/db/_bulk_docs | POST | No
+/db/_changes | * | No
+/db/_compact | * | No
+/db/_compact/design-doc | * | No
+/db/_ensure_full_commit | * | No
+/db/_view_cleanup | * | No
+/db/_security | * | No
+/db/_temp_view | * | No
+/db/_purge | * | No
+/db/_missing_revs | * | No
+/db/_revs_diff | * | No
+/db/_revs_limit | * | No
+/db/_local/id | * | No
