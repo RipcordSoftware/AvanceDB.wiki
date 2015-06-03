@@ -2,7 +2,7 @@ The following table shows the support for each of the REST verb/uri combinations
 
 URI|Verb|Supported|Params.|Supported|Notes
 ---|----|---------|-------|---------|-----
-/  | GET | Yes
+/  | GET | *Yes*
 /_active_tasks | GET | No
 /_all_dbs | GET | Yes
 /_config | GET | Partial | | | query_servers and native_query_servers only
