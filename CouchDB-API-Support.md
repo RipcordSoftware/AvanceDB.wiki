@@ -1,6 +1,6 @@
 The following table shows the support for each of the REST verb/uri combinations supported by AvanceDB.
 
-URI|Verb|Supported|Parameters|Supported|Notes
+URI|Verb|Supported|Params.|Supported|Notes
 ---|----|---------|----------|---------|-----
 /  | GET | Yes
 /_active_tasks | GET | No
