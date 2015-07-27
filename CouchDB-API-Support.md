@@ -47,3 +47,4 @@ URI|Verb|Support|Param|Support|Notes
         | PUT | **Partial** | batch | No
         | DELETE | **Partial** | rev | **Yes**
         |        |             | batch | No
+        | COPY   | No
