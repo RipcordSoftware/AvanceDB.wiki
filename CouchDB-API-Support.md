@@ -38,3 +38,12 @@ URI|Verb|Support|Param|Support|Notes
 /db/_revs_diff | * | No
 /db/_revs_limit | * | No
 /db/_local/id | * | No
+
+##Documents
+URI|Verb|Support|Param|Support|Notes
+---|----|-------|-----|-------|-----
+/db/doc | HEAD | **Yes**
+        | GET | **Partial** | * | No
+        | PUT | **Partial** | batch | No
+        | DELETE | **Partial** | rev | **Yes**
+        |        |             | batch | No
