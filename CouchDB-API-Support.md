@@ -24,7 +24,7 @@ URI|Verb|Support|Param|Support|Notes
     | PUT  | **Yes**
     | DELETE | **Yes**
     | POST | No
-/db/_all_docs | GET | Partial | conflicts | No
+/db/_all_docs | GET | Partial | conflicts | No | Ignored
               |     |         | descending | **Yes**
               |     |         | endkey | **Yes**
               |     |         | end_key | **Yes**
@@ -32,15 +32,15 @@ URI|Verb|Support|Param|Support|Notes
               |     |         | end_key_doc_id | **Yes**
               |     |         | include_docs | **Yes**
               |     |         | inclusive_end | **Yes**
-              |     |         | key | no
+              |     |         | key | no | Will be added
               |     |         | limit | **Yes**
               |     |         | skip | **Yes**
-              |     |         | stale | no
+              |     |         | stale | no | Ignored
               |     |         | startkey | **Yes**
               |     |         | start_key | **Yes**
               |     |         | startkey_docid | **Yes**
               |     |         | start_key_doc_id | **Yes**
-              |     |         | update_seq | no
+              |     |         | update_seq | no | Will be added
 /db/_all_docs | POST | No
 /db/_bulk_docs | POST | No
 /db/_changes | * | No
