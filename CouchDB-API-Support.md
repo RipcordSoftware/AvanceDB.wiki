@@ -24,7 +24,24 @@ URI|Verb|Support|Param|Support|Notes
     | PUT  | **Yes**
     | DELETE | **Yes**
     | POST | No
-/db/_all_docs | * | No
+/db/_all_docs | GET | Partial | conflicts | No
+              |     |         | descending | **Yes**
+              |     |         | endkey | **Yes**
+              |     |         | end_key | **Yes**
+              |     |         | endkey_docid | **Yes**
+              |     |         | end_key_doc_id | **Yes**
+              |     |         | include_docs | **Yes**
+              |     |         | inclusive_end | **Yes**
+              |     |         | key | no
+              |     |         | limit | **Yes**
+              |     |         | skip | **Yes**
+              |     |         | stale | no
+              |     |         | startkey | **Yes**
+              |     |         | start_key | **Yes**
+              |     |         | startkey_docid | **Yes**
+              |     |         | start_key_doc_id | **Yes**
+              |     |         | update_seq | no
+/db/_all_docs | POST | No
 /db/_bulk_docs | POST | No
 /db/_changes | * | No
 /db/_compact | * | No
