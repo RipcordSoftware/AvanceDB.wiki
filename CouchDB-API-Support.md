@@ -17,7 +17,6 @@ URI|Verb|Support|Param|Support|Notes
 /favicon | GET | No
 
 ##Database
-(URI is /db relative)
 URI|Verb|Support|Param|Support|Notes
 ---|----|-------|-----|-------|-----
     | HEAD | **Yes**
@@ -41,7 +40,7 @@ URI|Verb|Support|Param|Support|Notes
            |     |         | start_key | **Yes**
            |     |         | startkey_docid | **Yes**
            |     |         | start_key_doc_id | **Yes**
-             |     |         | update_seq | **Yes**
+           |     |         | update_seq | **Yes**
 /_all_docs | POST | No
 /_bulk_docs | POST | No
 /_changes | * | No
