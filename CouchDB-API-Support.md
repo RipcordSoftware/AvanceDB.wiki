@@ -19,7 +19,7 @@ URI|Verb|Support|Param|Support|Notes
 ##Database
 URI|Verb|Support|Param|Support|Notes
 ---|----|-------|-----|-------|-----
-    | HEAD | **Yes**
+/   | HEAD | **Yes**
     | GET  | **Yes**
     | PUT  | **Yes**
     | DELETE | **Yes**
