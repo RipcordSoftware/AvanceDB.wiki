@@ -17,44 +17,45 @@ URI|Verb|Support|Param|Support|Notes
 /favicon | GET | No
 
 ##Database
+(URI is /db relative)
 URI|Verb|Support|Param|Support|Notes
 ---|----|-------|-----|-------|-----
-/db | HEAD | **Yes**
+    | HEAD | **Yes**
     | GET  | **Yes**
     | PUT  | **Yes**
     | DELETE | **Yes**
     | POST | No
-/db/_all_docs | GET | Partial | conflicts | No | Ignored
-              |     |         | descending | **Yes**
-              |     |         | endkey | **Yes**
-              |     |         | end_key | **Yes**
-              |     |         | endkey_docid | **Yes**
-              |     |         | end_key_doc_id | **Yes**
-              |     |         | include_docs | **Yes**
-              |     |         | inclusive_end | **Yes**
-              |     |         | key | no | Will be added
-              |     |         | limit | **Yes**
-              |     |         | skip | **Yes**
-              |     |         | stale | no | Ignored
-              |     |         | startkey | **Yes**
-              |     |         | start_key | **Yes**
-              |     |         | startkey_docid | **Yes**
-              |     |         | start_key_doc_id | **Yes**
-              |     |         | update_seq | **Yes**
-/db/_all_docs | POST | No
-/db/_bulk_docs | POST | No
-/db/_changes | * | No
-/db/_compact | * | No
-/db/_compact/design-doc | * | No
-/db/_ensure_full_commit | * | No
-/db/_view_cleanup | * | No
-/db/_security | * | No
-/db/_temp_view | * | No
-/db/_purge | * | No
-/db/_missing_revs | * | No
-/db/_revs_diff | * | No
-/db/_revs_limit | * | No
-/db/_local/id | * | No
+/_all_docs | GET | Partial | conflicts | No | Ignored
+           |     |         | descending | **Yes**
+           |     |         | endkey | **Yes**
+           |     |         | end_key | **Yes**
+           |     |         | endkey_docid | **Yes**
+           |     |         | end_key_doc_id | **Yes**
+           |     |         | include_docs | **Yes**
+           |     |         | inclusive_end | **Yes**
+           |     |         | key | no | Will be added
+           |     |         | limit | **Yes**
+           |     |         | skip | **Yes**
+           |     |         | stale | no | Ignored
+           |     |         | startkey | **Yes**
+           |     |         | start_key | **Yes**
+           |     |         | startkey_docid | **Yes**
+           |     |         | start_key_doc_id | **Yes**
+             |     |         | update_seq | **Yes**
+/_all_docs | POST | No
+/_bulk_docs | POST | No
+/_changes | * | No
+/_compact | * | No
+/_compact/design-doc | * | No
+/_ensure_full_commit | * | No
+/_view_cleanup | * | No
+/_security | * | No
+/_temp_view | * | No
+/_purge | * | No
+/_missing_revs | * | No
+/_revs_diff | * | No
+/_revs_limit | * | No
+/_local/id | * | No
 
 ##Documents
 URI|Verb|Support|Param|Support|Notes
