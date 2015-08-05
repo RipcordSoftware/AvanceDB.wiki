@@ -32,7 +32,7 @@ URI|Verb|Support|Param|Support|Notes
            |     |         | end_key_doc_id | **Yes**
            |     |         | include_docs | **Yes**
            |     |         | inclusive_end | **Yes**
-           |     |         | key | no | Will be added
+           |     |         | key | **Yes**
            |     |         | limit | **Yes**
            |     |         | skip | **Yes**
            |     |         | stale | no | Ignored
