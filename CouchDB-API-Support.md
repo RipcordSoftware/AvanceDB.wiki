@@ -41,7 +41,13 @@ URI|Verb|Support|Param|Support|Notes
            |     |         | startkey_docid | **Yes**
            |     |         | start_key_doc_id | **Yes**
            |     |         | update_seq | **Yes**
-/_all_docs | POST | No
+/_all_docs | POST | Partial | conflicts | No | Ignored
+           |      |         | descending | **Yes**
+           |      |         | include_docs | **Yes**
+           |      |         | limit | **Yes**
+           |      |         | skip | **Yes**
+           |      |         | stale | no | Ignored
+           |      |         | update_seq | **Yes**
 /_bulk_docs | POST | No
 /_changes | * | No
 /_compact | * | No
