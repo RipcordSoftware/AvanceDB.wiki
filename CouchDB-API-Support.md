@@ -24,7 +24,7 @@ URI|Verb|Support|Param|Support|Notes
     | PUT  | **Yes**
     | DELETE | **Yes**
     | POST | No
-/_all_docs | GET | Partial | conflicts | No | Ignored
+/_all_docs | GET | **Partial** | conflicts | No | Ignored
            |     |         | descending | **Yes**
            |     |         | endkey | **Yes**
            |     |         | end_key | **Yes**
@@ -41,7 +41,7 @@ URI|Verb|Support|Param|Support|Notes
            |     |         | startkey_docid | **Yes**
            |     |         | start_key_doc_id | **Yes**
            |     |         | update_seq | **Yes**
-/_all_docs | POST | Partial | conflicts | No | Ignored
+/_all_docs | POST | **Partial** | conflicts | No | Ignored
            |      |         | descending | **Yes**
            |      |         | include_docs | **Yes**
            |      |         | limit | **Yes**
@@ -60,9 +60,9 @@ URI|Verb|Support|Param|Support|Notes
 /_missing_revs | * | No
 /_revs_diff | * | No
 /_revs_limit | * | No
-/_local/id | GET | Partial | * | No
-           | PUT | Partial | * | No
-           | DELETE | Partial | * | No
+/_local/id | GET | **Partial** | * | No
+           | PUT | **Partial** | * | No
+           | DELETE | **Partial** | * | No
            | Copy | No | * | No
 
 ##Documents
