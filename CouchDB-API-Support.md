@@ -60,7 +60,10 @@ URI|Verb|Support|Param|Support|Notes
 /_missing_revs | * | No
 /_revs_diff | * | No
 /_revs_limit | * | No
-/_local/id | * | No
+/_local/id | GET | Partial | * | No
+           | PUT | Partial | * | No
+           | DELETE | Partial | * | No
+           | Copy | No | * | No
 
 ##Documents
 URI|Verb|Support|Param|Support|Notes
