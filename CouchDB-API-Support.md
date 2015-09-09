@@ -23,7 +23,7 @@ URI|Verb|Support|Param|Support|Notes
     | GET  | **Yes**
     | PUT  | **Yes**
     | DELETE | **Yes**
-    | POST | No
+    | POST | **Yes**
 /_all_docs | GET | **Partial** | conflicts | No | Ignored
            |     |         | descending | **Yes**
            |     |         | endkey | **Yes**
