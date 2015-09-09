@@ -48,7 +48,8 @@ URI|Verb|Support|Param|Support|Notes
            |      |         | skip | **Yes**
            |      |         | stale | no | Ignored
            |      |         | update_seq | **Yes**
-/_bulk_docs | POST | No
+/_bulk_docs | POST | **Partial** | new_edits | Yes
+            |      |             | all_or_nothing | No
 /_changes | * | No
 /_compact | * | No
 /_compact/design-doc | * | No
