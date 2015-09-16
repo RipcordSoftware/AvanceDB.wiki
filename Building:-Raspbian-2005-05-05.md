@@ -24,3 +24,4 @@ sudo ln -s /usr/bin/g++-4.9 /usr/local/bin/g++
 sudo ln -s /usr/bin/gcc-4.9 /usr/local/bin/gcc
 sudo ln -s /usr/bin/gcov-4.9 /usr/local/bin/gcov
 ```
+After you execute that script snippet your default GCC installation will appear to be 4.9. If you don't want that simply remove the soft-links after this build.
