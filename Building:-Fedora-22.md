@@ -37,6 +37,11 @@ dnf install nodejs npm
 dnf install couchdb
 ```
 
+Start CouchDB:
+```bash
+systemctl start couchdb
+```
+
 You can now build AvanceDB in debug mode:
 ```bash
 make -j 2
