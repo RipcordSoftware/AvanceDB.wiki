@@ -30,6 +30,7 @@ You can validate that AvanceDB is running by pointing your browser to port 5994 
 If you want to develop against AvanceDB you will need a debug build, first we need to install some more packages
 
 ```bash
+sudo apt-get install couchdb
 sudo apt-get install openjdk-7-jre doxygen
 sudo apt-get install ruby lcov
 sudo apt-get install python-dev python-pip
