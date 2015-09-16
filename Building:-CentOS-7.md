@@ -31,7 +31,7 @@ If you want to develop against AvanceDB you will need a debug build, first we ne
 
 ```bash
 yum install java-1.8.0-openjdk doxygen
-yum install ruby lcov
+yum install ruby ruby-devel lcov
 yum install python-devel python-pip
 yum install nodejs npm
 ```
