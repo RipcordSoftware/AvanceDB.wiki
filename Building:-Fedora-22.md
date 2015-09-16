@@ -7,7 +7,7 @@ dnf install curl wget unzip pkgconfig
 
 Install development tools and libraries:
 ```bash
-dnf install gcc-c++ make autoconf git boost-devel
+dnf install gcc-c++ make autoconf git boost-devel zlib-devel
 ```
 
 Now we can pull the code, make a directory under your home directory, change to it and run the following:
