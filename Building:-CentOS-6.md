@@ -7,12 +7,18 @@ yum install curl wget unzip pkgconfig
 
 Install development tools and libraries:
 ```bash
+yum install make autoconf git zlib-devel
+
+# add SciLinux for GCC 4.9
 pushd /etc/yum.repos.d
 wget http://linuxsoft.cern.ch/cern/scl/slc6-scl.repo
 yum -y --nogpgcheck install devtoolset-3-gcc devtoolset-3-gcc-c++
 popd
 
-yum install make autoconf git zlib-devel
+# add EPEL for Boost
+wget https://dl.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm
+yum localinstall epel-release-6-8.noarch
+yum install boost148 boost148-devel boost148-static
 ```
 
 Update the command environment so we use GCC 4.9:
