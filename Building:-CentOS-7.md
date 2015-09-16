@@ -34,6 +34,12 @@ yum install java-1.8.0-openjdk doxygen
 yum install ruby lcov
 yum install python-devel python-pip
 yum install nodejs npm
+```
+
+We need to get CouchDB from EPEL, download it like this:
+```bash
+wget https://dl.fedoraproject.org/pub/epel/7/ppc64/e/epel-release-7-5.noarch.rpm
+yum localinstall epel-release-7-5.noarch.rpm
 yum install couchdb
 ```
 
