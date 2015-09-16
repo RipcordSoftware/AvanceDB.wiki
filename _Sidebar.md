@@ -12,6 +12,8 @@ Building
 
 >[[Debian 8 |Building: Debian 8]]
 
+>[[Ubuntu 12 |Building: Ubuntu 12]]
+
 >[[Ubuntu 15 |Building: Ubuntu 15]]
 
 >[[OSX 10.10 |Building: OSX 10.10]]
