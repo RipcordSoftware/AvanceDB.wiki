@@ -5,15 +5,13 @@ Install basic tools:
 yum install curl wget unzip pkgconfig
 ```
 
+Install development tools and libraries:
 ```bash
 pushd /etc/yum.repos.d
 wget http://linuxsoft.cern.ch/cern/scl/slc6-scl.repo
 yum -y --nogpgcheck install devtoolset-3-gcc devtoolset-3-gcc-c++
 popd
-```
 
-Install development tools and libraries:
-```bash
 yum install make autoconf git zlib-devel
 ```
 
