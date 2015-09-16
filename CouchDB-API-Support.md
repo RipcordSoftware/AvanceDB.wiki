@@ -53,13 +53,13 @@ URI|Verb|Support|Param|Support|Notes
 /_changes | * | No
 /_compact | * | No
 /_compact/design-doc | * | No
-/_ensure_full_commit | POST | *Yes*
+/_ensure_full_commit | POST | **Yes**
 /_view_cleanup | * | No
 /_security | * | No
 /_temp_view | * | No
 /_purge | * | No
 /_missing_revs | * | No
-/_revs_diff | * | No
+/_revs_diff | POST | **Yes**
 /_revs_limit | * | No
 /_local/id | GET | **Partial** | * | No
            | PUT | **Partial** | * | No
