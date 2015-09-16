@@ -36,7 +36,7 @@ You can validate that AvanceDB is running by pointing your browser to port 5994 
 ```
 
 # Developing with AvanceDB
-If you want to develop against AvanceDB you will need a debug build, this is easy to make:
+If you want to develop against AvanceDB you will need a debug build, this is easy to do:
 ```bash
 make -j 2
 ```
