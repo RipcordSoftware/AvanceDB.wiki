@@ -12,6 +12,8 @@ wget http://linuxsoft.cern.ch/cern/scl/slc6-scl.repo
 yum -y --nogpgcheck install devtoolset-3-gcc devtoolset-3-gcc-c++
 popd
 
+source /opt/rh/devtoolset-3/enable
+
 yum install make autoconf git zlib-devel
 ```
 
