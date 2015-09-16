@@ -48,6 +48,8 @@ make -j 2
 ```
 If you have more than two CPU cores on your system then you can increase the value of the `-j` parameter to decrease build times.
 
+Unfortunately on Fedora `selinux` will prevent the CouchDB beam process from opening a port to AvanceDB to replicate. So before running tests you will have to switch the `selinux` mode to `disabled` or `permissive`. For more information see this (page)[http://www.crypt.gen.nz/selinux/disable_selinux.html].
+
 Now you can run the tests:
 ```bash
 make test
