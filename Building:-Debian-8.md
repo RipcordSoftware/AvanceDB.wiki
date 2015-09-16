@@ -2,7 +2,7 @@ Building AvanceDB on Debian 8 is pretty easy. You'll need to execute the followi
 
 Install basic tools:
 ```bash
-apt-get install curl wget vim nano unzip pkgconf openssh-server
+apt-get install curl wget vim nano unzip pkgconf
 ```
 
 Install development tools and libraries:
