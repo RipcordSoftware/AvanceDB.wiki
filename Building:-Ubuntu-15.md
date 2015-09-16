@@ -39,7 +39,7 @@ sudo apt-get install nodejs npm
 
 Soft-link the `nodejs` binary as `node`:
 ```bash
-ln -s /usr/bin/nodejs /usr/bin/node
+sudo ln -s /usr/bin/nodejs /usr/bin/node
 ```
 
 Build in debug mode:
