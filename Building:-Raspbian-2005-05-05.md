@@ -28,7 +28,6 @@ After you execute that script snippet your default GCC installation will appear 
 
 Almost there, we just need some additional dependencies:
 ```bash
-sudo apt-get install libcppunit-dev
 sudo apt-get install libboost-all-dev
 ```
 
