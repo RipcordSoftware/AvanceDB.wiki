@@ -1,4 +1,3 @@
-#AvanceDB
 AvanceDB is an in-memory database implementing a large subset of the CouchDB REST API. We aim to support the following CouchDB features:
 * Futon and Fauxton
 * JavaScript Map/Reduce
@@ -7,8 +6,4 @@ AvanceDB is an in-memory database implementing a large subset of the CouchDB RES
 * Compatibility with common CouchDB clients like Cradle, Nano and others
 * Compatibility with PouchDB
 
-The main advantage AvanceDB has over CouchDB is blistering fast document lookup and map/reduce performance. If you are currently using CouchDB and struggle with view build times then AvanceDB should be a seamless replacement for your view workload.
-
-AvanceDB is **not** designed to replace CouchDB for document storage. We have permanent document store functionality on the product roadmap but we are unlikely to realize this feature for quite a while.
-
-AvanceDB is under active development, you can check out the current API support status [[here|CouchDB-API-Support]].
+If you know CouchDB then you'll pick up AvanceDB pretty quickly. We aim to come as close to CouchDB as possible, if you were to replicate a database from CouchDB to AvanceDB you can run your document queries and views and get the exact same results. If you spot any differences then raise them as an issue and we'll get straight on it.
