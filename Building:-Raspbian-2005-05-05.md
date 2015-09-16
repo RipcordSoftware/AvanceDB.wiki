@@ -11,3 +11,11 @@ Now we need to fool `apt` into thinking we are Debian Jessie
 sudo nano /etc/apt/sources.list
 ```
 Replace the text `wheezy` with the text `jessie`. Once you've completed these steps you'll need to restore the original setting.
+
+Next we have to install GCC 4.9 since the default wheezy GCC is *way* too old.
+```bash
+sudo apt-get install gcc-4.9 g++-4.9
+sudo ln -s /usr/bin/g++-4.9 /usr/local/bin/g++
+sudo ln -s /usr/bin/gcc-4.9 /usr/local/bin/gcc
+sudo ln -s /usr/bin/gcov-4.9 /usr/local/bin/gcov
+```
