@@ -12,10 +12,14 @@ wget http://linuxsoft.cern.ch/cern/scl/slc6-scl.repo
 yum -y --nogpgcheck install devtoolset-3-gcc devtoolset-3-gcc-c++
 popd
 
-source /opt/rh/devtoolset-3/enable
-
 yum install make autoconf git zlib-devel
 ```
+
+Update the command environment so we use GCC 4.9:
+```bash
+source /opt/rh/devtoolset-3/enable
+```
+You may want to put this in your `.profile` or `.bashrc` file to set your environment up correctly each time you start a session.
 
 Now we can pull the code, make a directory under your home directory, change to it and run the following:
 ```bash
