@@ -6,11 +6,11 @@ sudo apt-get update
 sudo apt-get upgrade
 ```
 
-Now we need to fool `apt` into thinking we are Debian Jessie
+Now we need to fool `aptitude` into thinking your Pi is running Debian Jessie:
 ```bash
 sudo nano /etc/apt/sources.list
 ```
-Replace the text `wheezy` with the text `jessie`. Once you've completed these steps you'll need to restore the original setting.
+Replace the text `wheezy` with the text `jessie`. Once you've completed **all** these steps you'll need to restore the original setting.
 
 Now we need to pull the latest package lists for `jessie` onto your Pi:
 ```bash
@@ -24,7 +24,7 @@ sudo ln -s /usr/bin/g++-4.9 /usr/local/bin/g++
 sudo ln -s /usr/bin/gcc-4.9 /usr/local/bin/gcc
 sudo ln -s /usr/bin/gcov-4.9 /usr/local/bin/gcov
 ```
-After you execute that script snippet your default GCC installation will appear to be 4.9. If you don't want that simply remove the soft-links after you've completed the build.
+After you execute that script snippet your default GCC installation will appear to be 4.9. If you don't want that simply remove the soft-links **after** you've completed the build below.
 
 Almost there, we just need some additional dependencies:
 ```bash
@@ -32,7 +32,7 @@ sudo apt-get install libcppunit-dev
 sudo apt-get install libboost-all-dev
 ```
 
-Now we can pull the code, make a directory under home directory and run the following:
+Now we can pull the code, make a directory under your home directory, change to it and run the following:
 ```bash
 git clone --recursive https://github.com/RipcordSoftware/AvanceDB.git
 cd AvanceDB
@@ -47,3 +47,5 @@ You can validate that AvanceDB is running by pointing your browser to port 5994 
 ```json
 {"couchdb":"Welcome","avancedb":"Welcome","uuid":"a2db86472466bcd02e84ac05a6c86185","version":"1.6.1","vendor":{"version":"0.0.1","name":"Ripcord Software"}}
 ```
+
+You should restore the original `wheezy` aptitude setting now and remove the GCC 4.9 soft-links if you want the default GCC to run other builds.
