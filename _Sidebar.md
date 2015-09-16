@@ -1,4 +1,4 @@
-[[Home | AvanceDB: Home]]
+[[Home | Home]]
 
 Building
 
