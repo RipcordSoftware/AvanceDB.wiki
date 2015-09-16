@@ -1,5 +1,7 @@
 [[Home | Home]]
 
+[[API | CouchDB-API-Support]]
+
 Building
 
 >[[CentOS 6 |Building: CentOS 6]]
