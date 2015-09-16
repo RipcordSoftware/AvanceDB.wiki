@@ -52,5 +52,3 @@ Now you can run the tests:
 ```bash
 make test
 ```
-
-You will need CouchDB for the tests to complete successfully. Unfortunately there are no pre-built packages for Debian 8, you can try out [this guide](https://cwiki.apache.org/confluence/display/COUCHDB/Debian) which will walk through an install of CouchDB on your system.
