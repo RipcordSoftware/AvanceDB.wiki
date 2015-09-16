@@ -14,4 +14,4 @@ Once you've built AvanceDB you can ask it for help:
 ```bash
 $ ./avancedb --help
 ```
-The command line options are very simple, you can specify the network address to listen on (`-a`) or the port to listen on (`-p`) or both of these options. If you run without any command line AvanceDB will start up listen on all network devices on port 5994.
+The command line options are very simple, you can specify the network address to listen on (`-a`) or the port to listen on (`-p`) or both of these options. If you run without any command line AvanceDB will start up listening on all network devices on port 5994.
