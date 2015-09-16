@@ -12,6 +12,11 @@ sudo nano /etc/apt/sources.list
 ```
 Replace the text `wheezy` with the text `jessie`. Once you've completed these steps you'll need to restore the original setting.
 
+Now we need to pull the latest package lists for `jessie` onto your pi:
+```bash
+sudo apt-get update
+```
+
 Next we have to install GCC 4.9 since the default wheezy GCC is *way* too old.
 ```bash
 sudo apt-get install gcc-4.9 g++-4.9
