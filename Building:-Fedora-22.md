@@ -27,7 +27,14 @@ You can validate that AvanceDB is running by pointing your browser to port 5994 
 ```
 
 # Developing with AvanceDB
-If you want to develop against AvanceDB you will need a debug build, this is easy to do:
+If you want to develop against AvanceDB you will need a debug build, first we need to install some more packages as `root`:
+
+```bash
+dnf install openjdk-7-jre doxygen
+dnf install ruby lcov
+dnf install python-dev python-pip
+dnf install nodejs npm
+```
 ```bash
 make -j 2
 ```
