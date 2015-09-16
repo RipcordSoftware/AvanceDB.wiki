@@ -4,7 +4,7 @@ Building
 
 >[[CentOS 7 |Building: CentOS 7]]
 
->[[Debian 8.0 |Building: Debian 8]]
+>[[Debian 8 |Building: Debian 8]]
 
 >[[Fedora 21 |Building: Fedora 21]]
 
