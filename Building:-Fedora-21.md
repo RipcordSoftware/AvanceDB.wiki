@@ -1,0 +1,1 @@
+We haven't finished the docs for building AvanceDB on Fedora 21 yet. Come back later if you are really interested or if you've managed to build AvanceDB then why not contribute a how-to?
