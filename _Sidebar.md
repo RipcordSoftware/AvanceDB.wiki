@@ -8,7 +8,7 @@ Building
 
 >[[Fedora 21 |Building: Fedora 21]]
 
->[[Ubuntu 15.0 |Building: Ubuntu 15.0]]
+>[[Ubuntu 15 |Building: Ubuntu 15]]
 
 >[[OSX 10.10 |Building: OSX 10.10]]
 
