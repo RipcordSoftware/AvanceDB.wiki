@@ -1,1 +1,44 @@
-We haven't finished the docs for building AvanceDB on Fedora 22 yet. Come back later if you are really interested or if you've managed to build AvanceDB then why not contribute a how-to?
+Building AvanceDB on Fedora 22 is pretty easy. However you'll need to execute the following `dnf` steps as root so be careful to follow closely.
+
+Install basic tools:
+```bash
+dnf install curl wget unzip pkgconfig
+```
+
+Install development tools and libraries:
+```bash
+dnf install gcc-c++ make autoconf git boost-devel
+```
+
+Now we can pull the code, make a directory under your home directory, change to it and run the following:
+```bash
+git clone --recursive https://github.com/RipcordSoftware/AvanceDB.git
+cd AvanceDB
+make -j 2 CONF=Release
+```
+Assuming all went well you should have a built AvanceDB release binary under `src/avancedb/dist/Release/GNU-Linux-x86`, change to that directory and run it:
+```bash
+cd src/avancedb/dist/Release/GNU-Linux-x86
+./avancedb
+```
+You can validate that AvanceDB is running by pointing your browser to port 5994 on your system, you should see something like:
+```json
+{"couchdb":"Welcome","avancedb":"Welcome","uuid":"a2db86472466bcd02e84ac05a6c86185","version":"1.6.1","vendor":{"version":"0.0.1","name":"Ripcord Software"}}
+```
+
+# Developing with AvanceDB
+If you want to develop against AvanceDB you will need a debug build, this is easy to do:
+```bash
+make -j 2
+```
+If you have more than two CPU cores on your system then you can increase the value of the `-j` parameter to decrease build times.
+
+Now you can run the tests:
+```bash
+make test
+```
+
+You will need CouchDB for the tests to complete successfully. Install it with:
+```bash
+dnf install couchdb
+```
