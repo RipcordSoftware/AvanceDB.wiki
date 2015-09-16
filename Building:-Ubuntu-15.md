@@ -44,6 +44,7 @@ sudo ln -s /usr/bin/nodejs /usr/bin/node
 
 Start CouchDB:
 ```bash
+systemctl enable couchdb
 systemctl start couchdb
 ```
 
