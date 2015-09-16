@@ -3,7 +3,7 @@ AvanceDB is an in-memory database implementing a large subset of the CouchDB RES
 * Futon and Fauxton
 * JavaScript Map/Reduce
 * Replication
-* Apache Lucene and Elasticsearch integration
+* Apache Lucene and ElasticSearch integration
 * Compatibility with common CouchDB clients like Cradle, Nano and others
 * Compatibility with PouchDB
 
