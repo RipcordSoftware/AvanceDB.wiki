@@ -19,6 +19,7 @@ popd
 wget https://dl.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm
 yum localinstall epel-release-6-8.noarch
 yum install boost148 boost148-devel boost148-static
+ln -s /usr/lib64/boost148/libboost_thread-mt.a /usr/lib64/boost148/libboost_thread.a
 ```
 
 Update the shell environment so we use GCC 4.9:
