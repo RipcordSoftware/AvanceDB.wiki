@@ -10,7 +10,7 @@ Building
 
 >[[Debian 8 |Building: Debian 8]]
 
->[[Fedora 21 |Building: Fedora 21]]
+>[[Fedora 22 |Building: Fedora 22]]
 
 >[[Ubuntu 15 |Building: Ubuntu 15]]
 
