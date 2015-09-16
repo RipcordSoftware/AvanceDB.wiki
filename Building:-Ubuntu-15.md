@@ -42,6 +42,11 @@ Soft-link the `nodejs` binary as `node`:
 sudo ln -s /usr/bin/nodejs /usr/bin/node
 ```
 
+Start CouchDB:
+```bash
+systemctl start couchdb
+```
+
 Build in debug mode:
 ```bash
 make -j 2
