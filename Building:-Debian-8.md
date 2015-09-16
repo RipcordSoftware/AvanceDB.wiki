@@ -34,3 +34,16 @@ You can validate that AvanceDB is running by pointing your browser to port 5994 
 ```json
 {"couchdb":"Welcome","avancedb":"Welcome","uuid":"a2db86472466bcd02e84ac05a6c86185","version":"1.6.1","vendor":{"version":"0.0.1","name":"Ripcord Software"}}
 ```
+
+# Developing with AvanceDB
+If you want to develop against AvanceDB you will need a debug build, this is easy to make:
+```bash
+make -j 2
+```
+
+Now you can run the tests:
+```bash
+make test
+```
+
+You will need CouchDB for the tests to complete successfully. Unfortunately there are no pre-built packages for Debian 8, you can try out [this guide](https://cwiki.apache.org/confluence/display/COUCHDB/Debian) which will walk through an install of CouchDB on your system.
