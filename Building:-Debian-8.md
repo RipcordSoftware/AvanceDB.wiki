@@ -7,16 +7,7 @@ apt-get install curl wget vim nano unzip pkgconf
 
 Install development tools and libraries:
 ```bash
-apt-get install g++ make autoconf git libboost-all-dev
-apt-get install openjdk-7-jre doxygen
-apt-get install ruby lcov
-apt-get install python-dev python-pip
-apt-get install nodejs npm
-```
-
-Soft-link the `nodejs` binary as `node`:
-```bash
-ln -s /usr/bin/nodejs /usr/bin/node
+apt-get install g++ make autoconf git libboost-all-dev zlib-dev
 ```
 
 Now we can pull the code, make a directory under your home directory, change to it and run the following:
@@ -36,7 +27,21 @@ You can validate that AvanceDB is running by pointing your browser to port 5994 
 ```
 
 # Developing with AvanceDB
-If you want to develop against AvanceDB you will need a debug build, this is easy to do:
+If you want to develop against AvanceDB you will need a debug build, first we need to install some more packages
+
+```bash
+apt-get install openjdk-7-jre doxygen
+apt-get install ruby lcov
+apt-get install python-dev python-pip
+apt-get install nodejs npm
+```
+
+Soft-link the `nodejs` binary as `node`:
+```bash
+ln -s /usr/bin/nodejs /usr/bin/node
+```
+
+Build in debug mode:
 ```bash
 make -j 2
 ```
