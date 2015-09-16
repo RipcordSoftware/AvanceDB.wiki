@@ -1,3 +1,5 @@
+[[Home | Home]
+
 Building
 
 >[[CentOS 6 |Building: CentOS 6]]
