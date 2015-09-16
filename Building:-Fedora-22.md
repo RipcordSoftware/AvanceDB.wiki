@@ -34,6 +34,7 @@ dnf install java-1.8.0-openjdk doxygen
 dnf install ruby lcov
 dnf install python-devel python-pip
 dnf install nodejs npm
+dnf install couchdb
 ```
 
 You can now build AvanceDB in debug mode:
@@ -45,9 +46,4 @@ If you have more than two CPU cores on your system then you can increase the val
 Now you can run the tests:
 ```bash
 make test
-```
-
-You will need CouchDB for the tests to complete successfully. Install it with:
-```bash
-dnf install couchdb
 ```
