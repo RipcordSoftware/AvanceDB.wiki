@@ -39,6 +39,7 @@ dnf install couchdb
 
 Start CouchDB:
 ```bash
+systemctl enable couchdb
 systemctl start couchdb
 ```
 
