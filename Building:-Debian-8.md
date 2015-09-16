@@ -40,6 +40,7 @@ If you want to develop against AvanceDB you will need a debug build, this is eas
 ```bash
 make -j 2
 ```
+If you have more than two CPU cores on your system then you can increase the value of the `-j` parameter to decrease build times.
 
 Now you can run the tests:
 ```bash
