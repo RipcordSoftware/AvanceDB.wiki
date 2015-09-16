@@ -8,9 +8,9 @@ Building
 
 >[[CentOS 7 |Building: CentOS 7]]
 
->[[Debian 8 |Building: Debian 8]]
-
 >[[Fedora 22 |Building: Fedora 22]]
+
+>[[Debian 8 |Building: Debian 8]]
 
 >[[Ubuntu 15 |Building: Ubuntu 15]]
 
