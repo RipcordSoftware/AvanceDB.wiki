@@ -21,7 +21,7 @@ yum localinstall epel-release-6-8.noarch
 yum install boost148 boost148-devel boost148-static
 ```
 
-Update the command environment so we use GCC 4.9:
+Update the shell environment so we use GCC 4.9:
 ```bash
 source /opt/rh/devtoolset-3/enable
 ```
