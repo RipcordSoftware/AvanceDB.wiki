@@ -10,7 +10,7 @@ If you know CouchDB then you'll pick up AvanceDB pretty quickly. We aim to come 
 
 If you spot a difference raise it as an issue and we'll get straight on it.
 
-Once you've built AvanceDB you can ask it for help:
+You should be able to build AvanceDB on any modern Linux. Check out our guides in the right hand panel. Once you've built AvanceDB you can ask it for help:
 ```bash
 $ ./avancedb --help
 ```
