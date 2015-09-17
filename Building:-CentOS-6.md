@@ -15,11 +15,9 @@ wget http://linuxsoft.cern.ch/cern/scl/slc6-scl.repo
 yum -y --nogpgcheck install devtoolset-3-gcc devtoolset-3-gcc-c++
 popd
 
-# add EPEL for Boost
-wget https://dl.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm
-yum localinstall epel-release-6-8.noarch
-yum install boost148 boost148-devel boost148-static
-ln -s /usr/lib64/boost148/libboost_thread-mt.a /usr/lib64/boost148/libboost_thread.a
+# we need a new(ish) Boost
+sudo wget http://repo.enetres.net/enetres.repo -O /etc/yum.repos.d/enetres.repo
+sudo yum install boost-devel
 ```
 
 Update the shell environment so we use GCC 4.9:
