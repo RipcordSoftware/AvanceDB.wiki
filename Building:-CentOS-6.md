@@ -43,7 +43,7 @@ You can validate that AvanceDB is running by pointing your browser to port 5994 
 ```
 
 # Developing with AvanceDB
-Developing AvanceDB on CentOS 6 will be hard work. It might be possible, but you are on your own here. As a quick guide you will need at least:
+Developing AvanceDB on CentOS 6 will be hard work. It should be possible, but you are on your own here. As a quick guide you will need at least:
 * Java
 * Ruby
 * Python
