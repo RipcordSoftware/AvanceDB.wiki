@@ -1,6 +1,12 @@
-If you want to build AvanceDB on OS X then you'll have to sully your pretty little machine with dev tools. AvanceDB will build with the default GCC(clang) or with Xcode. Oh well, here goes:
+If you want to build AvanceDB on OS X then you'll have to sully your pretty little machine with dev tools. Oh well, here goes:
 
-Firstly install [brew](http://brew.sh/):
+Firstly we need a C++ compiler, open a command window and type:
+```bash
+gcc
+```
+If you are a developer you will probably see GCC version number information printed in you console window. If you aren't a developer you probably don't have GCC installed and you have been prompted to install it. You can now choose between Xcode and the basic command line tools (the Install button option). AvanceDB will build with either Xcode or the basic GCC.
+
+Now install [brew](http://brew.sh/):
 ```bash
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
