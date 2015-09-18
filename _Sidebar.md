@@ -16,6 +16,6 @@ Building
 
 >[[Ubuntu 15 |Building: Ubuntu 15]]
 
->[[OS X 10.10 |Building: OSX 10.10]]
+>[[OS X 10.10 |Building: OS X 10.10]]
 
 >[[Raspbian 2005-05-05 |Building: Raspbian 2005-05-05]]
