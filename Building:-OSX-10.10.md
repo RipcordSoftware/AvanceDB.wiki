@@ -32,6 +32,8 @@ cd AvanceDB
 make -j 4 CONF=Release
 ```
 
+AvanceDB will build with the default GCC that ships with OSX 10.10, you don't need Xcode.
+
 Assuming all went well you should have a built AvanceDB release binary under `src/avancedb/dist/Release/GNU-Linux-x86`, change to that directory and run it:
 ```bash
 cd src/avancedb/dist/Release/GNU-Linux-x86
