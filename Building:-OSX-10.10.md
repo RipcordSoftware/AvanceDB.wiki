@@ -24,3 +24,20 @@ Now we need to do some Python plumbing:
 sudo easy_install pip
 sudo pip install json_tools
 ```
+
+And now we can pull the code, make a directory under your home directory, change to it and run the following:
+```bash
+git clone --recursive https://github.com/RipcordSoftware/AvanceDB.git
+cd AvanceDB
+make -j 4 CONF=Release
+```
+
+Assuming all went well you should have a built AvanceDB release binary under `src/avancedb/dist/Release/GNU-Linux-x86`, change to that directory and run it:
+```bash
+cd src/avancedb/dist/Release/GNU-Linux-x86
+./avancedb
+```
+You can validate that AvanceDB is running by pointing your browser to port 5994 on your system, you should see something like:
+```json
+{"couchdb":"Welcome","avancedb":"Welcome","uuid":"a2db86472466bcd02e84ac05a6c86185","version":"1.6.1","vendor":{"version":"0.0.1","name":"Ripcord Software"}}
+```
