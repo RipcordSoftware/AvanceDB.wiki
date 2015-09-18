@@ -1,1 +1,6 @@
-We haven't finished the docs for building AvanceDB on OSX 10.10 yet. Come back later if you are really interested or if you've managed to build AvanceDB then why not contribute a how-to?
+If you want to build AvanceDB on OSX then you'll have to sully your pretty little machine with dev tools. Oh well, here goes:
+
+Firstly install [brew](http://brew.sh/):
+```bash
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
