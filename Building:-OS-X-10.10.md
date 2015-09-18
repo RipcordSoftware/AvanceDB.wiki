@@ -4,7 +4,11 @@ Firstly we need a C++ compiler, open a command window and type:
 ```bash
 gcc
 ```
-If you are a developer you will probably see GCC version number information printed in you console window. If you aren't a developer you probably don't have GCC installed and you have been prompted to install it. You can now choose between Xcode and the basic command line tools (the Install button option). AvanceDB will build with either Xcode or the basic GCC.
+If you are a developer you will probably see GCC version number information printed in you console window. If you aren't a developer you probably don't have GCC installed and you have been prompted to install it. 
+
+![](http://railsapps.github.io/images/installing-mavericks-popup.png)
+
+You can now choose between Xcode and the basic command line tools (the Install button option).AvanceDB will build with either Xcode or the basic GCC.
 
 Now install [brew](http://brew.sh/):
 ```bash
