@@ -56,7 +56,7 @@ URI|Verb|Support|Param|Support|Notes
 /_ensure_full_commit | POST | **Yes**
 /_view_cleanup | * | No
 /_security | * | No
-/_temp_view | * | No
+/_temp_view | * | No | | | Returns a stub response
 /_purge | * | No
 /_missing_revs | * | No
 /_revs_diff | POST | **Yes**
