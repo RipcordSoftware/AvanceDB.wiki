@@ -70,8 +70,17 @@ URI|Verb|Support|Param|Support|Notes
 URI|Verb|Support|Param|Support|Notes
 ---|----|-------|-----|-------|-----
 /db/doc | HEAD | **Yes**
-        | GET | **Partial** | * | No
+        | GET | **Yes**
         | PUT | **Partial** | batch | No
         | DELETE | **Partial** | rev | **Yes**
         |        |             | batch | No
         | COPY   | No
+
+##Designs
+URI|Verb|Support|Param|Support|Notes
+---|----|-------|-----|-------|-----
+/db/design | HEAD | **Yes**
+           | GET | **Yes**
+           | PUT | **Partial** | batch | No
+           | DELETE | **Yes** | rev | **Yes**
+           | COPY   | No
