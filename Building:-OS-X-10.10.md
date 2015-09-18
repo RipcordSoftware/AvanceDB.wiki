@@ -4,7 +4,7 @@ Firstly we need a C++ compiler, open a command window and type:
 ```bash
 gcc
 ```
-If you are a developer you will probably see GCC version number information printed in you console window. If you aren't a developer you probably don't have GCC installed and you have been prompted to install it. 
+If you are a developer you will probably see the GCC version number information printed in you console window. If you aren't a developer you probably don't have GCC installed and you have been prompted to install it. 
 
 ![](http://railsapps.github.io/images/installing-mavericks-popup.png)
 
