@@ -1,4 +1,4 @@
-If you want to build AvanceDB on OSX then you'll have to sully your pretty little machine with dev tools. Oh well, here goes:
+If you want to build AvanceDB on OSX then you'll have to sully your pretty little machine with dev tools. AvanceDB will build with the default GCC or with Xcode. Oh well, here goes:
 
 Firstly install [brew](http://brew.sh/):
 ```bash
@@ -31,8 +31,6 @@ git clone --recursive https://github.com/RipcordSoftware/AvanceDB.git
 cd AvanceDB
 make -j 4 CONF=Release
 ```
-
-AvanceDB will build with the default GCC that ships with OSX 10.10, you don't need Xcode.
 
 Assuming all went well you should have a built AvanceDB release binary under `src/avancedb/dist/Release/GNU-Linux-x86`, change to that directory and run it:
 ```bash
