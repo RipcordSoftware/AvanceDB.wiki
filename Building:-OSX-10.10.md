@@ -18,3 +18,9 @@ It seems that brew's `boost` installs the `_mt` versions of the threading librar
 sudo ln -s /usr/local/lib/libboost_thread-mt.a /usr/local/lib/libboost_thread.a
 sudo ln -s /usr/local/lib/libboost_thread-mt.dylib /usr/local/lib/libboost_thread.dylib
 ```
+
+Now we need to do some Python plumbing:
+```bash
+sudo easy_install pip
+sudo pip install json_tools
+```
