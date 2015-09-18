@@ -8,9 +8,9 @@ If you are a developer you will probably see GCC version number information prin
 
 ![](http://railsapps.github.io/images/installing-mavericks-popup.png)
 
-You can now choose between Xcode and the basic command line tools (the Install button option).AvanceDB will build with either Xcode or the basic GCC.
+You can now choose between Xcode and the basic command line tools (the Install button option). AvanceDB will build with either Xcode or the basic GCC.
 
-Now install [brew](http://brew.sh/):
+Once you have a working GCC you can now install [brew](http://brew.sh/):
 ```bash
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
