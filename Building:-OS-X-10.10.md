@@ -1,4 +1,4 @@
-If you want to build AvanceDB on OSX then you'll have to sully your pretty little machine with dev tools. AvanceDB will build with the default GCC(clang) or with Xcode. Oh well, here goes:
+If you want to build AvanceDB on OS X then you'll have to sully your pretty little machine with dev tools. AvanceDB will build with the default GCC(clang) or with Xcode. Oh well, here goes:
 
 Firstly install [brew](http://brew.sh/):
 ```bash
