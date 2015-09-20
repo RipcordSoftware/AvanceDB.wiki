@@ -66,6 +66,11 @@ mkdir -p ~/Library/LaunchAgents
 ln -sfv /usr/local/opt/couchdb/*.plist ~/Library/LaunchAgents
 ```
 
+And now start CouchDB:
+```bash
+launchctl load ~/Library/LaunchAgents/homebrew.mxcl.couchdb.plist
+```
+
 Build in debug mode:
 ```bash
 make -j 2
