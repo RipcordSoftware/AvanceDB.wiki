@@ -42,7 +42,7 @@ You can validate that AvanceDB is running by pointing your browser to port 5994 
 {"couchdb":"Welcome","avancedb":"Welcome","uuid":"a2db86472466bcd02e84ac05a6c86185","version":"1.6.1","vendor":{"version":"0.0.1","name":"Ripcord Software"}}
 ```
 
-# Developing with AvanceDB
+## Developing with AvanceDB
 Developing AvanceDB on CentOS 6 will be hard work. It should be possible, but you are on your own here. As a quick guide you will need at least:
 * Java
 * Ruby
