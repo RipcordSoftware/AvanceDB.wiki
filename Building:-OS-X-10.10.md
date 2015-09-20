@@ -52,7 +52,7 @@ You can validate that AvanceDB is running by pointing your browser to port 5994 
 {"couchdb":"Welcome","avancedb":"Welcome","uuid":"a2db86472466bcd02e84ac05a6c86185","version":"1.6.1","vendor":{"version":"0.0.1","name":"Ripcord Software"}}
 ```
 
-# Developing with AvanceDB
+## Developing with AvanceDB
 If you want to develop against AvanceDB you will need a debug build, first we need to install some more packages
 
 ```bash
