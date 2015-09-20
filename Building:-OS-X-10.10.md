@@ -60,6 +60,12 @@ brew install node
 brew install couchdb
 ```
 
+Configure your system to start CouchDB on start-up:
+```bash
+mkdir -p ~/Library/LaunchAgents
+ln -sfv /usr/local/opt/couchdb/*.plist ~/Library/LaunchAgents
+```
+
 Build in debug mode:
 ```bash
 make -j 2
