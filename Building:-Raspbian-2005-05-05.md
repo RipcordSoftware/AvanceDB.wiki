@@ -19,7 +19,7 @@ sudo apt-get update
 
 Next we have to install GCC 4.9 since the default wheezy GCC is *way* too old.
 ```bash
-sudo apt-get install gcc-4.9 g++-4.9 m4
+sudo apt-get install gcc-4.9 g++-4.9
 sudo ln -s /usr/bin/g++-4.9 /usr/local/bin/g++
 sudo ln -s /usr/bin/gcc-4.9 /usr/local/bin/gcc
 sudo ln -s /usr/bin/gcov-4.9 /usr/local/bin/gcov
@@ -29,6 +29,7 @@ After you execute that script snippet your default GCC installation will appear 
 Almost there, we just need some additional dependencies:
 ```bash
 sudo apt-get install libboost-all-dev
+sudo apt-get install m4
 ```
 
 Now we can pull the code, make a directory under your home directory, change to it and run the following:
