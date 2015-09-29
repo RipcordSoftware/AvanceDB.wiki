@@ -1,5 +1,10 @@
 Building AvanceDB on Mint 17 is pretty easy. You'll need to execute the following steps as root or by prefixing the command lines with `sudo`.
 
+Make sure the package database is current:
+```bash
+sudo apt-get update
+```
+
 Install basic tools:
 ```bash
 sudo apt-get install curl wget unzip pkgconf
