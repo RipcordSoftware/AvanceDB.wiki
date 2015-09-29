@@ -44,7 +44,7 @@ sudo apt-get install couchdb
 
 Soft-link the `nodejs` binary as `node`:
 ```bash
-ln -s /usr/bin/nodejs /usr/bin/node
+sudo ln -s /usr/bin/nodejs /usr/bin/node
 ```
 
 Build in debug mode:
