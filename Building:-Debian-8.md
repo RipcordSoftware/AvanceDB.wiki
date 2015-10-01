@@ -1,8 +1,13 @@
 Building AvanceDB on Debian 8 is pretty easy. You'll need to execute the following steps as root or by prefixing the command lines with `sudo`.
 
+Make sure the most up to date packages are available:
+```bash
+apt-get update
+```
+
 Install basic tools:
 ```bash
-apt-get install curl wget unzip pkgconf
+apt-get install curl wget unzip bzip2 pkgconf
 ```
 
 Install development tools and libraries:
