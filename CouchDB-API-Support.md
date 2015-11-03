@@ -56,7 +56,23 @@ URI|Verb|Support|Param|Support|Notes
 /_ensure_full_commit | POST | **Yes**
 /_view_cleanup | * | No
 /_security | * | No
-/_temp_view | POST | **Experimental**| | | Under development
+/_temp_view | POST | **Partial** | conflicts | No | Ignored
+            |      |             | descending | **Yes**
+            |      |             | endkey | **Yes**
+            |      |             | end_key | **Yes**
+            |      |             | endkey_docid | **Yes**
+            |      |             | end_key_doc_id | **Yes**
+            |      |             | include_docs | **Yes**
+            |      |             | inclusive_end | **Yes**
+            |      |             | key | **Yes**
+            |      |             | limit | **Yes**
+            |      |             | skip | **Yes**
+            |      |             | stale | no | Ignored
+            |      |             | startkey | **Yes**
+            |      |             | start_key | **Yes**
+            |      |             | startkey_docid | **Yes**
+            |      |             | start_key_doc_id | **Yes**
+            |      |             | update_seq | no
 /_purge | * | No
 /_missing_revs | * | No
 /_revs_diff | POST | **Yes**
