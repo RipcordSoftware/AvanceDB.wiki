@@ -21,6 +21,7 @@ brew install boost
 brew install pkg-config
 brew install wget
 brew install cppunit
+brew install automake
 ```
 
 It seems that brew's `boost` installs the `_mt` versions of the threading libraries, so we have to fix that:
