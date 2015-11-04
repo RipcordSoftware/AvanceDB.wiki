@@ -73,6 +73,9 @@ URI|Verb|Support|Param|Support|Notes
             |      |             | startkey_docid | **Yes**
             |      |             | start_key_doc_id | **Yes**
             |      |             | update_seq | no
+            |      |             | group | no | To be added
+            |      |             | group_level | no | To be added
+            |      |             | reduce | no | To be added
 /_purge | * | No
 /_missing_revs | * | No
 /_revs_diff | POST | **Yes**
