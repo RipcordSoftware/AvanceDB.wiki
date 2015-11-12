@@ -1,5 +1,10 @@
 Building AvanceDB on Mint 17 is pretty easy. You'll need to execute the following steps as root or by prefixing the command lines with `sudo`.
 
+The C++ compiler that ships with Mint 17 is too old to build AvanceDB, we'll need a newer version so we add another aptitude source:
+```
+sudo add-apt-repository -y ppa:ubuntu-toolchain-r/test
+```
+
 Make sure the package database is current:
 ```bash
 sudo apt-get update
@@ -12,14 +17,14 @@ sudo apt-get install curl wget unzip pkgconf
 
 Install development tools and libraries:
 ```bash
-sudo apt-get install g++ make autoconf automake libtool git libboost-all-dev zlib1g-dev
+sudo apt-get install g++-4.9 make autoconf automake libtool git libboost-all-dev zlib1g-dev
 ```
 
 Now we can pull the code, make a directory under your home directory, change to it and run the following:
 ```bash
 git clone --recursive https://github.com/RipcordSoftware/AvanceDB.git
 cd AvanceDB
-make -j 2 CONF=Release
+make -j 2 CONF=Release CXX=g++-4.9
 ```
 Assuming all went well you should have a built AvanceDB release binary under `src/avancedb/dist/Release/GNU-Linux-x86`, change to that directory and run it:
 ```bash
