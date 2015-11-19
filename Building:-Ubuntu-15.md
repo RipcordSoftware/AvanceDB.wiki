@@ -7,7 +7,7 @@ sudo apt-get install curl wget unzip pkgconf
 
 Install development tools and libraries:
 ```bash
-sudo apt-get install g++ make autoconf git libboost-all-dev zlib1g-dev
+sudo apt-get install g++ make autoconf git libboost-all-dev zlib1g-dev libtool
 ```
 
 Now we can pull the code, make a directory under your home directory, change to it and run the following:
