@@ -14,6 +14,8 @@ Building
 
 >[[Ubuntu 12 |Building: Ubuntu 12]]
 
+>[[Ubuntu 14 |Building: Ubuntu 14]]
+
 >[[Ubuntu 15 |Building: Ubuntu 15]]
 
 >[[Mint 17 |Building: Mint 17]]
