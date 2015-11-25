@@ -3,6 +3,7 @@ The following tables show the support for each of the REST verb/uri combinations
 ##Server
 URI|Verb|Support|Param|Support|Notes
 ---|----|-------|-----|-------|-----
+/  | HEAD | **Yes**
 /  | GET | **Yes**
 /_active_tasks | GET | No | | | Returns a stub response
 /_all_dbs | GET | **Yes**
