@@ -85,7 +85,7 @@ URI|Verb|Support|Param|Support|Notes
 /_local/id | GET | **Partial** | * | No
            | PUT | **Partial** | * | No
            | DELETE | **Partial** | * | No
-           | Copy | No | * | No
+           | COPY | No | * | No
 
 ##Documents
 URI|Verb|Support|Param|Support|Notes
