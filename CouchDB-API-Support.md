@@ -80,7 +80,8 @@ URI|Verb|Support|Param|Support|Notes
 /_purge | * | No
 /_missing_revs | * | No
 /_revs_diff | POST | **Yes**
-/_revs_limit | * | No
+/_revs_limit | GET | **Yes**     | | | Always returns 1
+/_revs_limit | PUT | No
 /_local/id | GET | **Partial** | * | No
            | PUT | **Partial** | * | No
            | DELETE | **Partial** | * | No
