@@ -34,12 +34,7 @@ sudo apt-get install couchdb
 sudo apt-get install openjdk-7-jre doxygen
 sudo apt-get install ruby lcov
 sudo apt-get install python-dev python-pip
-sudo apt-get install nodejs npm
-```
-
-Soft-link the `nodejs` binary as `node`:
-```bash
-sudo ln -s /usr/bin/nodejs /usr/bin/node
+sudo apt-get install nodejs nodejs-legacy npm
 ```
 
 Start CouchDB:
