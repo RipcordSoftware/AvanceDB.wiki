@@ -38,12 +38,7 @@ If you want to develop against AvanceDB you will need a debug build, first we ne
 apt-get install openjdk-7-jre doxygen
 apt-get install ruby lcov
 apt-get install python-dev python-pip
-apt-get install nodejs npm
-```
-
-Soft-link the `nodejs` binary as `node`:
-```bash
-ln -s /usr/bin/nodejs /usr/bin/node
+apt-get install nodejs nodejs-legacy npm
 ```
 
 Build in debug mode:
