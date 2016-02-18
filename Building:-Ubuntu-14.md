@@ -43,13 +43,8 @@ If you want to develop against AvanceDB you will need a debug build, first we ne
 sudo apt-get install openjdk-7-jre doxygen
 sudo apt-get install ruby ruby-dev lcov
 sudo apt-get install python-dev python-pip
-sudo apt-get install nodejs npm
+sudo apt-get install nodejs nodejs-legacy npm
 sudo apt-get install couchdb
-```
-
-Soft-link the `nodejs` binary as `node`:
-```bash
-sudo ln -s /usr/bin/nodejs /usr/bin/node
 ```
 
 Build in debug mode:
