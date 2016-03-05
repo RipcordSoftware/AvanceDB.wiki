@@ -1,4 +1,4 @@
-The following steps **might** get you a working AvancDB on FreeBSD 10.2. However it probably won't since we haven't finished it yet.
+The following steps **might** get you a working AvanceDB on FreeBSD 10.2. However it probably won't since we haven't finished it yet.
 
 ```bash
 pkg install gmake
