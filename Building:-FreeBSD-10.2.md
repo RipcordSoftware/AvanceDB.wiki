@@ -3,11 +3,11 @@ The following steps **might** get you a working AvanceDB on FreeBSD 10.2. Howeve
 ```bash
 pkg install gmake
 pkg install libtool
+pkg install gettext
 pkg install wget
 pkg install curl
 pkg install boost-libs
 pkg install pkg-config
-pkg install llvm37
 pkg install rsync
 ```
 
