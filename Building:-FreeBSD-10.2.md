@@ -2,7 +2,7 @@ The following steps will probably get you a working AvanceDB on FreeBSD 10.2. If
 
 ```bash
 pkg install gmake
-pkg install autconf
+pkg install autoconf
 pkg install automake
 pkg install libtool
 pkg install gettext
