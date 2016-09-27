@@ -1,6 +1,6 @@
-> AvanceDB doesn't build on OSX right now. This is because Apple don't support TLS in XCode or clang.
-> Apparently using clang installed via brew solves this issue. We'll update the wiki page when
-> we've had a chance to test it.
+> AvanceDB will build on OSX again after a short break due to Apple's crappy support for the C++ standard
+> in their compiler. A bit of engineering has solved the issue. However the instructions below are now out of date
+> and while they may work are not the shortest route to a working AvanceDB. I'll update them when I can.
 
 ---
 
