@@ -2,7 +2,7 @@ Building AvanceDB on Ubuntu 15 is pretty easy. You'll need to have at least `sud
 
 Install basic tools:
 ```bash
-sudo apt-get install curl wget unzip pkgconf
+sudo apt-get install curl wget unzip bzip2 pkgconf
 ```
 
 Install development tools and libraries:
