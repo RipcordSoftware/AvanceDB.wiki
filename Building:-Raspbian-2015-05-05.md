@@ -43,5 +43,3 @@ You can validate that AvanceDB is running by pointing your browser to port 5994 
 ```json
 {"couchdb":"Welcome","avancedb":"Welcome","uuid":"a2db86472466bcd02e84ac05a6c86185","version":"1.6.1","vendor":{"version":"0.0.1","name":"Ripcord Software"}}
 ```
-
-You should restore the original `wheezy` aptitude setting now and remove the GCC 4.9 soft-links if you want the default GCC to run other builds.
