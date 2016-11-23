@@ -36,7 +36,7 @@ Now we can pull the code, make a directory under your home directory, change to 
 ```bash
 git clone --recursive https://github.com/RipcordSoftware/AvanceDB.git
 cd AvanceDB
-make -j 2 CONF=Release
+make CC=gcc-4.9 CXX=g++-4.9 CONF=Release -j2
 ```
 Assuming all went well you should have a built AvanceDB release binary under `src/avancedb/dist/Release/GNU-Linux-x86`, change to that directory and run it:
 ```bash
