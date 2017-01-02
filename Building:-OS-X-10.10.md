@@ -30,10 +30,12 @@ brew install cppunit
 brew install automake
 ```
 
-It seems that brew's `boost` installs the `_mt` versions of the threading libraries, so we have to fix that:
+It seems that brew's `boost` installs the `_mt` versions of the atomic and threading libraries, so we have to fix that:
 ```bash
 sudo ln -s /usr/local/lib/libboost_thread-mt.a /usr/local/lib/libboost_thread.a
 sudo ln -s /usr/local/lib/libboost_thread-mt.dylib /usr/local/lib/libboost_thread.dylib
+sudo ln -s /usr/local/lib/libboost_atomic-mt.a /usr/local/lib/libboost_atomic.a
+sudo ln -s /usr/local/lib/libboost_atomic-mt.dylib /usr/local/lib/libboost_atomic.dylib
 ```
 
 Now we need to do some Python plumbing:
