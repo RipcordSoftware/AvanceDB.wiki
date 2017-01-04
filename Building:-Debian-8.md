@@ -12,14 +12,14 @@ apt-get install curl wget unzip bzip2 pkgconf
 
 Install development tools and libraries:
 ```bash
-apt-get install g++ make autoconf automake libtool git libboost-all-dev zlib1g-dev
+apt-get install g++ make autoconf autoconf2.13 automake libtool git libboost-all-dev zlib1g-dev
 ```
 
 Now we can pull the code, make a directory under your home directory, change to it and run the following:
 ```bash
 git clone --recursive https://github.com/RipcordSoftware/AvanceDB.git
 cd AvanceDB
-make -j 2 CONF=Release
+make -j2 CONF=Release
 ```
 Assuming all went well you should have a built AvanceDB release binary under `src/avancedb/dist/Release/GNU-Linux-x86`, change to that directory and run it:
 ```bash
