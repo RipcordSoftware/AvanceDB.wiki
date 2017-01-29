@@ -36,7 +36,7 @@ If you want to develop against AvanceDB you will need a debug build, first we ne
 
 ```bash
 apt-get install openjdk-7-jre doxygen
-apt-get install ruby lcov
+apt-get install ruby ruby-dev lcov
 apt-get install python-dev python-pip
 apt-get install nodejs nodejs-legacy npm
 ```
