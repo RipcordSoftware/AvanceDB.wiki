@@ -20,7 +20,7 @@ Building
 
 >[[Mint 17 |Building: Mint 17]]
 
->[[OS X 10.10 |Building: OS X 10.10]]
+>[[OS X and macOS |Building:-OS-X-and-macOS]]
 
 >[[FreeBSD 10.2 |Building: FreeBSD 10.2]]
 
