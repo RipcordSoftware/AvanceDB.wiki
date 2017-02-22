@@ -1,8 +1,24 @@
-> AvanceDB will build on OSX again after a short break due to Apple's crappy support for the C++ standard
-> in their compiler. A bit of engineering has solved the issue. However the instructions below are now out of date
-> and while they may work are not the shortest route to a working AvanceDB. I'll update them when I can.
+# Installing
 
----
+On OS X and macOS you can install AvanceDB with [brew](https://brew.sh/). If you don't already have `brew` installed then run the following command in a terminal window:
+
+```bash
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
+Once you have `brew` installed you can install AvanceDB as follows:
+
+```bash
+brew install ripcordsoftware/packages/avancedb
+```
+
+You can now install and start AvanceDB as a daemon:
+
+```bash
+sudo brew services start ripcordsoftware/packages/avancedb
+```
+
+# Building from source
 
 If you want to build AvanceDB on OS X then you'll have to sully your pretty little machine with dev tools. Oh well, here goes:
 
