@@ -23,10 +23,10 @@ URI|Verb|Support|Param|Support|Notes
 URI|Verb|Support|Param|Support|Notes
 ---|----|-------|-----|-------|-----
 /   | HEAD | **Yes**
-    | GET  | **Yes**
-    | PUT  | **Yes**
-    | DELETE | **Yes**
-    | POST | **Yes**
+/   | GET  | **Yes**
+/   | PUT  | **Yes**
+/   | DELETE | **Yes**
+/   | POST | **Yes**
 /_all_docs | GET | **Partial** | conflicts | No | Ignored
            |     |         | descending | **Yes**
            |     |         | endkey | **Yes**
