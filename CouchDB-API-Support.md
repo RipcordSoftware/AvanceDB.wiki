@@ -1,6 +1,6 @@
 The following tables show the support for each of the REST verb/uri combinations supported by AvanceDB. If a combination isn't listed then it probably isn't supported yet.
 
-##Server
+## Server
 
 URI|Verb|Support|Param|Support|Notes
 ---|----|-------|-----|-------|-----
@@ -18,7 +18,7 @@ URI|Verb|Support|Param|Support|Notes
 /_uuids | GET | **Yes** | count | **Yes**
 /favicon | GET | No
 
-##Database
+## Database
 
 URI|Verb|Support|Param|Support|Notes
 ---|----|-------|-----|-------|-----
@@ -89,7 +89,7 @@ URI|Verb|Support|Param|Support|Notes
            | DELETE | **Partial** | * | No
            | COPY | No | * | No
 
-##Documents
+## Documents
 
 URI|Verb|Support|Param|Support|Notes
 ---|----|-------|-----|-------|-----
@@ -100,7 +100,7 @@ URI|Verb|Support|Param|Support|Notes
         |        |             | batch | No
         | COPY   | No
 
-##Designs
+## Designs
 
 URI|Verb|Support|Param|Support|Notes
 ---|----|-------|-----|-------|-----
