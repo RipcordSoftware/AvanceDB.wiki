@@ -9,6 +9,8 @@ On OS X and macOS you can install AvanceDB with [brew](https://brew.sh/). If you
 Once you have `brew` installed you can install AvanceDB as follows:
 
 ```bash
+brew install autoconf@2.13 && \
+brew install autoconf && \
 brew install ripcordsoftware/packages/avancedb
 ```
 
